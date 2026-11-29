@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0b1563;
+  --color-navy-deep: #070e45;
+  --color-orange: #ff6a1f;
+  --color-orange-dark: #c2410c;
+  --color-cream: #fff4ec;
+  --color-lilac: #c3ccff;
+  --color-mist: #eef2ff;
+  --font-sans: "Montserrat", Arial, sans-serif;
+  --font-display: "Anton", Arial, sans-serif;
+}
+
+body {
+  background: #f4f5fb;
+  color: #0b1563;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+.btn-primary { background: #ff6a1f; color: #0a1257; }
+.btn-navy { background: #0b1563; color: #ffffff; }
+.btn-ghost { background: #ffffff; color: #0b1563; border: 1.5px solid #d1d5db; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.card { background: #ffffff; border: 1.5px solid #e5e7eb; border-radius: 14px; }
+.field {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #d1d5db;
+  background: #ffffff;
+  color: #0b1563;
+  font-size: 15px;
+}
+.label { font-size: 14px; font-weight: 600; }
+.pill { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
