@@ -8,8 +8,14 @@ Na etapa 2 este arquivo vira a instrução do agente. As imagens em `referencias
 ## Como o agente decide
 
 Recebe: a arte, o pedido do cliente e o Kit de Marca do cliente.
-Devolve: `aprovada` ou `refazer`, com o motivo em uma frase e o que mudar.
-Regra geral: na dúvida entre aprovar e refazer, refazer. Uma peça só passa se cumprir os quatro blocos abaixo.
+Devolve um de três resultados, com o motivo em uma frase:
+
+- `aprovada`: cumpre os quatro blocos abaixo.
+- `refazer`: tem erro objetivo. Volta para o motor sem o cliente ver.
+- `aprovada com aviso`: está correta, mas a linha visual é diferente da do Kit de Marca. Vai para o cliente com o aviso "fora da linha visual da marca", e ele decide se aprova.
+
+O que é erro objetivo (sempre `refazer`): logo errado ou deformado, erro de português ou de dado, texto ilegível, informação do pedido faltando, imagem com defeito.
+O que é linha visual diferente (fica a critério do usuário): cor, fonte, estampa, tipo de foto ou composição que não seguem o padrão da marca. Definido pelo Diego em 01/12/2026.
 
 ## 1. Marca
 
@@ -75,15 +81,17 @@ Regras: uma técnica principal por peça; no máximo duas cores na estampa; o s�
 
 ## Referência externa de acabamento
 
-Portfólio de John John Dias (behance.net/jdsanbr). Foram vistas as capas dos 12 projetos, não o conteúdo interno de cada case. O que observar como nível de acabamento, sem copiar as peças:
+Portfólio de John John Dias (behance.net/jdsanbr). Os 24 cases mais recentes foram vistos um a um e estão descritos em `referencia-john-john-dias.md`. Resumo do que observar, sem copiar as peças:
 
-- alto contraste, muitas vezes preto e branco com uma única cor de destaque;
+- base preto e branco com uma única cor dona da marca;
 - tipografia grande tratada como imagem;
-- formas simples e fortes, poucos elementos;
-- composição editorial, com muito respiro.
+- padrão do símbolo aplicado grande, estourado;
+- foto tratada na cor da marca ou em P&B;
+- série de posts coesa e variada.
 
 ## O que ainda falta para a v2
 
-- 10 peças reprovadas pelo Diego com o motivo. Hoje a base só tem exemplos aprovados.
+- Exemplos reais de peça "fora da linha visual", para o agente calibrar o aviso. Hoje a base só tem exemplos aprovados.
+- Os 48 cases mais antigos do John John Dias, se o Diego quiser.
 - Teste de calibração: Diego e agente julgam as mesmas 30 peças.
 - As correções registradas pelo designer na fila de suporte entram aqui como novas regras.
